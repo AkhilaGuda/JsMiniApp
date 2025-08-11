@@ -79,6 +79,3 @@ userDropdown.addEventListener('change', () => {
 });
 
 loadUsers();
-
-
-
